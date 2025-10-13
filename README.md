@@ -1,4 +1,4 @@
-# Logistic Regression Optimization — Custom BFGS, Multi-Class, and SciPy Comparison  
+# Logistic Regression Optimization Custom BFGS, Multi-Class, and SciPy Comparison  
 
 This repository contains a **manual implementation** of Logistic Regression optimized using **BFGS (Broyden–Fletcher–Goldfarb–Shanno)**, along with comparative experiments against **SciPy’s `fmin_bfgs`** implementation.
 ---
